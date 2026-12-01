@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energiajuomakalenteri</title>
+
+<style>
+  body { font-family: sans-serif; background: #10243a; color: #fff; text-align: center; padding: 20px; }
+
+  #calendar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; max-width: 700px; margin: 20px auto; }
+  @media (min-width: 700px) { #calendar { grid-template-columns: repeat(6, 1fr); } }
+
+  .door { aspect-ratio: 3 / 4; font-size: 1.8rem; font-weight: bold; border: 0; border-radius: 8px; background: #dce6ee; color: #10243a; cursor: pointer; }
+  .today  { outline: 4px solid #ff4d2e; }
+  .locked { opacity: .4; cursor: not-allowed; }
+  .gold   { background: #e8b923; }
+
+  #popup { border: 0; border-radius: 12px; padding: 20px; width: min(90vw, 360px); text-align: center; color: #10243a; }
+  #popup::backdrop { background: rgba(0, 0, 0, .7); }
+  #drink-image { width: 100%; max-height: 300px; object-fit: contain; }
+</style>
+</head>
+
+<body>
+
+<h1>Energiajuomakalenteri</h1>
+
+<section id="calendar">
+  <button class="door">1</button>
+  <button class="door">2</button>
+  <button class="door">3</button>
+  <button class="door">4</button>
+  <button class="door">5</button>
+  <button class="door">6</button>
+  <button class="door">7</button>
+  <button class="door">8</button>
+  <button class="door">9</button>
+  <button class="door">10</button>
+  <button class="door">11</button>
+  <button class="door">12</button>
+  <button class="door">13</button>
+  <button class="door">14</button>
+  <button class="door">15</button>
+  <button class="door">16</button>
+  <button class="door">17</button>
+  <button class="door">18</button>
+  <button class="door">19</button>
+  <button class="door">20</button>
+  <button class="door">21</button>
+  <button class="door">22</button>
+  <button class="door">23</button>
+  <button class="door gold">24</button>
+</section>
+
+<dialog id="popup">
+  <img id="drink-image" src="" alt="">
+  <h2 id="drink-name"></h2>
+  <button id="close-button">Sulje</button>
+</dialog>
+
+<script src="script.js"></script>
+
+</body>
+</html>
